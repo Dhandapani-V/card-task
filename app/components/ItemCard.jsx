@@ -54,8 +54,6 @@ export default function ItemCard({ item, onDelete }) {
     </Typography>
   </Box>
 )}
-
-
       {/* Card Content */}
       <CardContent>
         <Typography variant="h6" fontWeight="bold" gutterBottom noWrap>
